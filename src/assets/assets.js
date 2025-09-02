@@ -3,6 +3,9 @@ export const Skill = [
     'CSS',
     'JS',
     'React js',
+    'Node js',
+    'Mongodb',
+    'Express',
     'Tailwind CSS',
     'PHP',
     'MySql'

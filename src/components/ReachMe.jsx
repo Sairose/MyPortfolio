@@ -1,5 +1,5 @@
 import React from 'react'
-import { ReachOut } from '../assets/asstes'
+import { ReachOut } from '../assets/assets'
 
 export default function ReachMe() {
   return (

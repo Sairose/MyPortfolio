@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { Education, Skill } from '../assets/asstes';
+import { Education, Skill } from '../assets/assets';
 
 export default function Background() {
     const [hide, setHide] = useState(false);
