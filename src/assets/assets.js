@@ -45,12 +45,12 @@ export const MyProjectData = [
     {
         project:"Coke Front-end Design Own",
         description:"Developed a landing page of Coca-cola with responsiveness using JavaScript, HTML, CSS and GSAP for animation.",
-        codeLink: "https://github.com/Sairose/Coca-cola-Animated-site"
+        codeLink: " https://sairose.github.io/Coca-cola-Animated-site/"
     },
     {
         project:"FIXMYPC",
         description:"Developed a webapp that connect client with skilled technician. Feature like login, signup, booking, managing user, relatime chatting has been implemented. It is MERN stack project where bcrypt.js, socket.io, jwt-token has been used",
-        codeLink:"https://github.com/Sairose/fixmypc"
+        codeLink:"https://fixmypc-u4qb.onrender.com"
     },
     
 ]
