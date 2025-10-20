@@ -1,36 +1,40 @@
-import React,{useRef, useState} from 'react'
-import About from './About'
-import Background from './Background'
-import ReachMe from './ReachMe'
-import Links from './Links'
-import MyProject from './MyProject'
-
+import { motion } from "framer-motion";
 
 export default function Hero() {
-  const head1 = useRef(null);
-  const [xVal, setXVal] = useState(0);
-  const [yVal, setYVal] = useState(0);
-  function handleH1(e){
-    // console.log(e.clientX, e.clientY)
-    setXVal((e.clientX - head1.current.getBoundingClientRect().x - head1.current.getBoundingClientRect().width/2)/40);
-    setYVal(-(e.clientY - head1.current.getBoundingClientRect().y - head1.current.getBoundingClientRect().height/2)/10)
-    head1.current.style.transform = `rotateX(${xVal}deg) rotateY(${yVal}deg)`
-  }
   return (
-    <>
-      <div onMouseMove={handleH1} id="hero" className='w-full h-screen flex flex-col items-center justify-center gap-4 '>
-        <h1 ref={head1} className='font-extrabold text-center duration-200 ease-linear '>
-          <span className='text-4xl sm:text-7xl lg:text-9xl'>Welcome to My</span> 
-          <br/> 
-          <span className='text-3xl sm:text-6xl lg:text-7xl'>Design Portfolio</span> 
-        </h1>
-        <p className='text-3xl mt-2 text-[#ff4500]'>Front-end Developer</p>
-        <Links />
+    <section className="h-screen flex flex-col justify-center items-center text-center bg-gradient-to-br from-[#0D1117] to-[#111827] text-white px-4">
+      <motion.h1
+        initial={{ opacity: 0, y: -50 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1 }}
+        className="text-5xl sm:text-7xl font-extrabold mb-4"
+      >
+        Hi, I’m <span className="text-[#00E0B0]">Sairose</span> 👋
+      </motion.h1>
+
+      <motion.p
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.5 }}
+        className="text-2xl sm:text-3xl text-gray-300"
+      >
+        Full Stack Developer • Creator • Problem Solver
+      </motion.p>
+
+      <div className="mt-8 flex gap-6">
+        <a
+          href="#projects"
+          className="px-6 py-3 bg-[#00E0B0] text-black rounded-lg font-semibold hover:bg-[#00c29b] transition-all"
+        >
+          View Projects
+        </a>
+        <a
+          href="#contact"
+          className="px-6 py-3 border border-[#00E0B0] rounded-lg hover:bg-[#00E0B0] hover:text-black transition-all"
+        >
+          Contact Me
+        </a>
       </div>
-      <About />
-      <Background />
-      <MyProject/>
-      <ReachMe />
-    </>
-  )
+    </section>
+  );
 }
